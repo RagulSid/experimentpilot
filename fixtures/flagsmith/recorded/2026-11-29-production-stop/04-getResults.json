@@ -1,0 +1,169 @@
+{
+  "route": "getResults",
+  "method": "GET",
+  "path": "api/v1/environments/<env key>/experiments/650/results/",
+  "query": null,
+  "status": 200,
+  "request": null,
+  "response": {
+    "results": {
+      "as_of": "2026-11-29T07:45:09.866025Z",
+      "last_error_at": null,
+      "refresh_requested_at": "2026-11-29T07:45:09.785200Z",
+      "payload": {
+        "metrics": [
+          {
+            "variants": {
+              "control": {
+                "n": 10,
+                "sum": 8,
+                "sum_squares": 8
+              },
+              "variant_b": {
+                "n": 9,
+                "sum": 7,
+                "sum_squares": 7
+              }
+            },
+            "inference": {
+              "variant_b": null
+            },
+            "metric_id": 639,
+            "conversions_timeseries": {
+              "points": [
+                {
+                  "bucket": "2026-11-26T13:00:00+00:00",
+                  "converted_identities": {
+                    "control": 2,
+                    "variant_b": 2
+                  }
+                },
+                {
+                  "bucket": "2026-11-26T15:00:00+00:00",
+                  "converted_identities": {
+                    "control": 1,
+                    "variant_b": 1
+                  }
+                },
+                {
+                  "bucket": "2026-11-26T16:00:00+00:00",
+                  "converted_identities": {
+                    "control": 1,
+                    "variant_b": 1
+                  }
+                },
+                {
+                  "bucket": "2026-11-26T17:00:00+00:00",
+                  "converted_identities": {
+                    "variant_b": 1
+                  }
+                },
+                {
+                  "bucket": "2026-11-26T19:00:00+00:00",
+                  "converted_identities": {
+                    "variant_b": 1
+                  }
+                },
+                {
+                  "bucket": "2026-11-27T02:00:00+00:00",
+                  "converted_identities": {
+                    "control": 2
+                  }
+                },
+                {
+                  "bucket": "2026-11-27T04:00:00+00:00",
+                  "converted_identities": {
+                    "variant_b": 1
+                  }
+                },
+                {
+                  "bucket": "2026-11-27T06:00:00+00:00",
+                  "converted_identities": {
+                    "control": 1
+                  }
+                },
+                {
+                  "bucket": "2026-11-27T12:00:00+00:00",
+                  "converted_identities": {
+                    "control": 1
+                  }
+                }
+              ],
+              "granularity": "hour"
+            }
+          }
+        ],
+        "srm_p_value": null,
+        "exposures_timeseries": {
+          "points": [
+            {
+              "bucket": "2026-11-26T13:00:00+00:00",
+              "new_identities": {
+                "control": 3,
+                "variant_b": 3
+              }
+            },
+            {
+              "bucket": "2026-11-26T15:00:00+00:00",
+              "new_identities": {
+                "control": 1,
+                "variant_b": 1
+              }
+            },
+            {
+              "bucket": "2026-11-26T16:00:00+00:00",
+              "new_identities": {
+                "control": 1,
+                "variant_b": 1
+              }
+            },
+            {
+              "bucket": "2026-11-26T17:00:00+00:00",
+              "new_identities": {
+                "variant_b": 1
+              }
+            },
+            {
+              "bucket": "2026-11-26T18:00:00+00:00",
+              "new_identities": {
+                "variant_b": 1
+              }
+            },
+            {
+              "bucket": "2026-11-26T19:00:00+00:00",
+              "new_identities": {
+                "variant_b": 1
+              }
+            },
+            {
+              "bucket": "2026-11-27T02:00:00+00:00",
+              "new_identities": {
+                "control": 2
+              }
+            },
+            {
+              "bucket": "2026-11-27T04:00:00+00:00",
+              "new_identities": {
+                "variant_b": 1
+              }
+            },
+            {
+              "bucket": "2026-11-27T06:00:00+00:00",
+              "new_identities": {
+                "control": 2
+              }
+            },
+            {
+              "bucket": "2026-11-27T12:00:00+00:00",
+              "new_identities": {
+                "control": 1
+              }
+            }
+          ],
+          "granularity": "hour"
+        }
+      },
+      "is_final": false
+    }
+  }
+}
