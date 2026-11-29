@@ -4,6 +4,8 @@ You describe an experiment in one sentence. An agent drafts the Flagsmith experi
 
 Entry for **Toggle Wars** (WeMakeDevs x Flagsmith): **Track 02: AI Agents and Feature Flags**, and, as the same project, **Track 04: Flagsmith Agent Skills** (see [Track 04](#track-04-the-agent-skill)).
 
+**Demo video:** https://youtu.be/T8NgY8lABQI. The [results and screenshots](#results-in-the-flagsmith-dashboard) are below.
+
 ## Try it in 60 seconds
 
 Node 22 or newer. No accounts, no keys, no network beyond `npm ci`.
@@ -22,6 +24,24 @@ The demo labels every part: **RECORDED-REAL** (saved from a real run: the AI pla
 The live test page is https://ragulsid.github.io/experimentpilot/. It ran the real experiment (650, Production) from Thu Nov 26, 18:50 IST. The experiment was completed on Sun Nov 29, 13:27 IST with rollout `control`, so every visitor now sees the control headline and no new results are collected.
 
 **Result of the real experiment: no clear winner.** In Flagsmith's final results (as of Sun Nov 29, 13:15 IST), 19 real visitors saw the page: control 8 of 10 clicked (80.0%) and variant_b 7 of 9 (77.8%). That is far too few to tell the headlines apart, so Flagsmith computed no interval. Some of the 19 are our own test loads. Source: [fixtures/flagsmith/recorded/2026-11-29-production-final-results/](fixtures/flagsmith/recorded/2026-11-29-production-final-results/).
+
+## Results in the Flagsmith dashboard
+
+Screenshots taken on Sun Nov 29 from the signed-in Flagsmith dashboard, read-only, with the address bar cropped because it contains the environment key. Each number matches the recorded API responses linked beside it.
+
+**Real experiment 650, Production: completed, rollout `control`, no clear winner.** Real `web_` traffic only, 19 visitors, some of them our own test loads. Recorded: [final results](fixtures/flagsmith/recorded/2026-11-29-production-final-results/), [STOP](fixtures/flagsmith/recorded/2026-11-29-production-stop/).
+
+![Experiment 650 in Production: status Completed, started 26 Nov, ended 29 Nov, flag creatordigest_headline, metric Early access clicks, Control rolled out to everyone, 19 users enrolled, no winning variation](media/experiment-650-production-overview.png)
+
+![Experiment 650 results table: control 10 exposures at 80.0%, variant_b 9 exposures at 77.8%, no credible interval or win probability; conversions over time from 26 Nov 13:00 to 27 Nov 12:00 UTC; as of 29 Nov 2026, 07:45 UTC](media/experiment-650-production-results.png)
+
+The results box above still says "Collecting data" although the experiment is completed. That is the dashboard's wording when there is too little data to compute a result; no more data is being collected.
+
+**Rehearsal experiment 579, Development: completed, rollout `control`.** **Scripted traffic:** 400 `sim_` visitors at made-up rates plus 4 real `web_` visits, so these numbers say nothing about real users. Recorded: [web-results](fixtures/flagsmith/recorded/2026-11-26-web-results/), [dev-stop](fixtures/flagsmith/recorded/2026-11-26-dev-stop/).
+
+![Experiment 579 in Development: status Completed, Flagsmith banner "65% Winner Probability Confirmed, consider rolling out variant_b", 404 users enrolled, lift +9.2%, chance to be best 65%, Control rolled out to everyone](media/experiment-579-development-results.png)
+
+The dashboard's banner suggests rolling out variant_b at a 65% chance to be best. ExperimentPilot's readout of the same numbers said `no_clear_winner`, because the plan pre-registered a 95% threshold and the 95% interval for the lift, [−39.1%, +57.5%], includes zero. A person then approved STOP with `control`. That refusal to call a winner early is the point of the readout.
 
 ## How Flagsmith is used
 
